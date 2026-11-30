@@ -1,5 +1,13 @@
 # synthdata
 
+## ⚠️ Disclaimer
+
+This repository is provided as an example only. It is not actively maintained, and its
+dependencies (npm packages and any bundled third-party libraries) are not monitored or
+updated for security vulnerabilities, so it may contain components with known security issues.
+Use it at your own risk, and review and update all dependencies before using any part of it
+in your own environment.
+
 Generate synthetic tabular data for Metric Insights datasets. Ask an LLM to design a schema for the industry/measure you describe, then generate rows locally and PUT them to a manual dataset via `/api/dataset_data`.
 
 ## Params
